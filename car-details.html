@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Details</title>
+<link rel="stylesheet" href="car-details.css">
+</head>
+<body>
+
+<header>
+    <h1>Premium Car Hub</h1>
+    <nav>
+<a href="index.html">Home</a>
+<a href="inventory.html">Inventory</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="login.html">Login</a>
+<a href="admin.html">Admin</a>
+</nav>
+</header>
+
+<section class="car-container">
+
+    <img id="carImage" src="" alt="Car">
+
+    <div class="car-info">
+
+        <h2 id="carName"></h2>
+
+        <p><strong>Year:</strong> <span id="carYear"></span></p>
+
+        <p><strong>Price:</strong> <span id="carPrice"></span></p>
+
+        <p><strong>Engine:</strong> <span id="carEngine"></span></p>
+
+        <p><strong>Transmission:</strong> Automatic</p>
+
+        <p><strong>Fuel Type:</strong> Petrol</p>
+
+        <button id="bookBtn">Book Test Drive</button>
+
+    </div>
+
+</section>
+
+<section class="booking-section" id="bookingSection">
+
+<h2>Book A Test Drive</h2>
+
+<form id="bookingForm">
+
+<input type="text" id="fullname" placeholder="Full Name" required>
+
+<input type="email" id="email" placeholder="Email Address" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<input type="date" id="date" required>
+
+<button type="submit">Confirm Booking</button>
+
+</form>
+
+<div id="success"></div>
+
+</section>
+
+<script src="car-details.js"></script>
+
+</body>
+</html>
